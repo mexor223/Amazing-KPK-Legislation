@@ -24,6 +24,11 @@
       "name": "ФЗ о воинской службе",
       "filename": "fzovs",
       "url": "https://raw.githubusercontent.com/mexor223/Amazing-KPK-Legislation/main/documents/fzovs.md"
-    }
+    },
+    {
+      "name": "ФЗ О служебных и охраняемых территориях",
+      "filename": "fzoterr",
+      "url": "https://raw.githubusercontent.com/mexor223/Amazing-KPK-Legislation/main/documents/fzoterr.md"
+    },
   ]
 }
