@@ -1,6 +1,11 @@
 {
   "documents": [
     {
+      "name": "Конституция",
+      "filename": "const",
+      "url": "https://raw.githubusercontent.com/mexor223/Amazing-KPK-Legislation/main/documents/const.md"
+    },
+    {
       "name": "ФЗ о полиции",
       "filename": "fzop",
       "url": "https://raw.githubusercontent.com/mexor223/Amazing-KPK-Legislation/main/documents/fzop.md"
